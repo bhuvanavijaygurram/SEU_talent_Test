@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Shield Frame -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,25 C64,26 72,26 78,28 C78,40 78,54 78,54 C78,68 64,78 54,83 C44,78 30,68 30,54 C30,54 30,40 30,28 C36,26 44,26 54,25 Z" />
+
+    <!-- Inner Shield Accent Line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D3E4FF"
+        android:strokeWidth="1.2"
+        android:pathData="M54,29.5 C61.5,30.3 67.5,30.3 72.5,31.8 C72.5,41.5 72.5,52.5 72.5,52.5 C72.5,64 61.5,72 54,76 C46.5,72 35.5,64 35.5,52.5 C35.5,52.5 35.5,41.5 35.5,31.8 C40.5,30.3 46.5,30.3 54,29.5 Z" />
+
+    <!-- Graduation Cap Diamond -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34 L73,41 L54,48 L35,41 Z" />
+        
+    <!-- Skullcap part of Graduation Cap -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,45 L44,50 C44,53.5 64,53.5 64,50 L64,45 Z" />
+
+    <!-- Tassel -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D3E4FF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,41 L39,47 L39,53" />
+
+    <!-- Open Book Left Page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,68 C49,63.5 41.5,63.5 37.5,67 L37.5,58.5 C41.5,55 49,55 54,59.5 Z" />
+
+    <!-- Open Book Right Page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,68 C59,63.5 66.5,63.5 70.5,67 L70.5,58.5 C66.5,55 59,55 54,59.5 Z" />
+</vector>

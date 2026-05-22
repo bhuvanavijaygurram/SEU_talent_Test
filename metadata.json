@@ -1,0 +1,6 @@
+{
+  "name": "SEU",
+  "description": "Talent test and college info application for Georgian National University SEU admission.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
