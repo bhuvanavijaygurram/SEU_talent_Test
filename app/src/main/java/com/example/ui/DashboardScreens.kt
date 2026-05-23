@@ -219,7 +219,7 @@ fun HomeScreen(modifier: Modifier = Modifier) {
                 )
                 Spacer(modifier = Modifier.height(6.dp))
                 Text(
-                    text = "Georgia National University SEU is a premier institution dedicated to academic rigor and innovation. Our SAT-standard talent test evaluates Math & English proficiency to identify future leaders.",
+                    text = "Georgian National University SEU is a premier institution dedicated to academic rigor and innovation. Our SAT-standard talent test evaluates Math & English proficiency to identify future leaders.",
                     style = MaterialTheme.typography.bodyMedium,
                     color = Color.White.copy(alpha = 0.85f),
                     lineHeight = 20.sp
@@ -657,7 +657,7 @@ fun ExamScreen(
                         }
                         Spacer(modifier = Modifier.height(10.dp))
                         Text(
-                            text = "This exam evaluates academic proficiency for matching scholarship offers up to ₹11 Lakhs at Georgia National University SEU.",
+                            text = "This exam evaluates academic proficiency for matching scholarship offers up to ₹11 Lakhs at Georgian National University SEU.",
                             style = MaterialTheme.typography.bodyMedium,
                             color = TextSecondary
                         )
@@ -683,7 +683,7 @@ fun ExamScreen(
                         ExamInstructionRow(icon = Icons.Default.ListAlt, bold = "Structure: ", text = "30 Multiple Choice Questions (MCQ format).")
                         ExamInstructionRow(icon = Icons.Default.Translate, bold = "Subject Split: ", text = "15 English & 15 Math Questions.")
                         ExamInstructionRow(icon = Icons.Default.Check, bold = "Scoring Policy: ", text = "One correct answer will give you one mark and no negative marking.")
-                        ExamInstructionRow(icon = Icons.Default.VisibilityOff, bold = "Scoring: ", text = "Your final mark is hidden immediately from you and submitted directly to Georgia National University SEU Admissions Faculty.")
+                        ExamInstructionRow(icon = Icons.Default.VisibilityOff, bold = "Scoring: ", text = "Your final mark is hidden immediately from you and submitted directly to Georgian National University SEU Admissions Faculty.")
                     }
                 }
 
@@ -801,15 +801,9 @@ fun ExamScreen(
                                     .fillMaxWidth()
                                     .height(76.dp)
                                     .clip(RoundedCornerShape(16.dp))
-                                    .let { modifier ->
-                                        if (isInputValid) {
-                                            modifier.clickable {
-                                                validationError = null
-                                                viewModel.startExam()
-                                            }
-                                        } else {
-                                            modifier
-                                        }
+                                    .clickable(enabled = isInputValid) {
+                                        validationError = null
+                                        viewModel.startExam()
                                     }
                                     .testTag("register_and_read_rules_btn"),
                                 shape = RoundedCornerShape(16.dp),
@@ -828,7 +822,7 @@ fun ExamScreen(
                                 ) {
                                     Column(modifier = Modifier.weight(1f).padding(end = 8.dp)) {
                                         Text(
-                                            text = "START GEORGIA NATIONAL UNIVERSITY SEU EXAM",
+                                            text = "START GEORGIAN NATIONAL UNIVERSITY SEU EXAM",
                                             style = MaterialTheme.typography.bodyMedium.copy(letterSpacing = 0.5.sp),
                                             fontWeight = FontWeight.ExtraBold,
                                             color = if (isInputValid) Color.White else SEUBentoTextGray,
@@ -1555,7 +1549,7 @@ fun FacultyScreen(
                     )
 
                     Text(
-                        text = "Enrollment grades and metrics are classified for authorized Georgia National University SEU faculty reviews only.",
+                        text = "Enrollment grades and metrics are classified for authorized Georgian National University SEU faculty reviews only.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = TextSecondary,
                         textAlign = TextAlign.Center
